@@ -1,0 +1,102 @@
+服务已启动，根目录：C:\Users\zhuzh\Desktop\圆锥曲线\圆锥曲线笔记
+本机访问：  http://127.0.0.1:8081/
+局域网访问：http://192.168.0.4:8081/
+局域网访问：http://26.153.26.105:8081/
+局域网访问：http://192.168.150.1:8081/
+局域网访问：http://192.168.248.1:8081/
+按 Ctrl+C 停止服务。
+192.168.0.7 - "GET /assets/fig-hyp-focalchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-midchord-eq.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-kslopes.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-polar.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyperbola-diameter.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-dot.svg HTTP/1.1" 200 -
+192.168.0.4 - "GET / HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyperbola-distance.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-def.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-fourforms.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-latus.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focalradius.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focustriangle.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-dot.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focalchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-midchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-kslopes.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-third.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-polar.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-idea.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-steps.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-translate.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-sum.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-para.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET / HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/tex-svg.js HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig1-definition.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig3-directrix.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig4-properties.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-focal-radius.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-eccentricity.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig2-focus-triangle.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-focus-area.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-right-angle-count.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-dot.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-focal-chord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-midpoint-chord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-midchord-eq.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-kslopes.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-third-definition.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-diameter-theorem.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-tangent.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-polar.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ellipse-distance.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-def.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-directrix.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-asymptote.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-latus.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-focalradius.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-focustriangle.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-dot.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-focalchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-midchord-eq.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-kslopes.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyperbola-diameter.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyp-polar.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-hyperbola-distance.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-def.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-fourforms.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-latus.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focalradius.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focustriangle.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-dot.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-focalchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-midchord.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-kslopes.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-third.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-par-polar.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-idea.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-steps.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-translate.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-sum.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-product.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-homo-para.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-def.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-proof.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-hyp.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-par.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-ellipse-example.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-harmonic.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig-ratio-compare.svg HTTP/1.1" 200 -
+192.168.0.7 - code 404, message File not found
+192.168.0.7 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+192.168.0.7 - code 404, message File not found
+192.168.0.7 - "GET /apple-touch-icon.png HTTP/1.1" 404 -
+192.168.0.7 - code 404, message File not found
+192.168.0.7 - "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.7 - "GET /assets/fig1-definition.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig3-directrix.svg HTTP/1.1" 200 -
+192.168.0.7 - "GET /assets/fig4-properties.svg HTTP/1.1" 200 -
